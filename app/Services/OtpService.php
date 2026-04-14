@@ -22,7 +22,7 @@ class OtpService
         
         $otp = Otp::create([
             'identifier' => $identifier,
-            'token' => $code,
+            'code' => $code,
             'used' => false,
             'expires_at' => Carbon::now()->addMinutes(15),
         ]);
@@ -39,7 +39,7 @@ class OtpService
     public function verify(string $identifier, string $token): bool
     {
         $otp = Otp::where('identifier', '=', $identifier)
-            ->where('token', '=', $token)
+            ->where('code', '=', $token)
             ->where('used', '=', false)
             ->where('expires_at', '>', Carbon::now())
             ->first();

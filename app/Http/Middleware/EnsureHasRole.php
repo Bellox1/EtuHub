@@ -13,7 +13,18 @@ class EnsureHasRole
      */
     public function handle(Request $request, Closure $next, string $role): Response
     {
-        if (!$request->user() || $request->user()->role !== $role) {
+        $user = $request->user();
+
+        if (!$user) {
+            abort(403);
+        }
+
+        // Le SuperAdmin a accès à tout
+        if ($user->role === 'superadmin') {
+            return $next($request);
+        }
+
+        if ($user->role !== $role) {
             abort(403, 'Unauthorized. Required role: ' . $role);
         }
 

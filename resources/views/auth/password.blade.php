@@ -23,10 +23,27 @@
 
         <div class="space-y-2">
             <label class="font-label text-xs font-semibold text-slate-400 tracking-wider uppercase" for="password">{{ __('auth.password') }}</label>
-            <div class="relative">
+            <div class="relative group">
                 <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">lock</span>
-                <input name="password" class="w-full pl-12 pr-4 py-3.5 bg-slate-50 border-none rounded-xl focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all duration-200 outline-none text-slate-900 placeholder:text-slate-300" id="password" type="password" required autofocus/>
+                <input name="password" id="password" class="w-full pl-12 pr-12 py-3.5 bg-slate-50 border-none rounded-xl focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all duration-200 outline-none text-slate-900 placeholder:text-slate-300" type="password" required autofocus/>
+                <button type="button" onclick="togglePassword('password', this)" class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined">visibility</span>
+                </button>
             </div>
+
+            <script>
+                function togglePassword(id, el) {
+                    const input = document.getElementById(id);
+                    const icon = el.querySelector('.material-symbols-outlined');
+                    if (input.type === 'password') {
+                        input.type = 'text';
+                        icon.innerText = 'visibility_off';
+                    } else {
+                        input.type = 'password';
+                        icon.innerText = 'visibility';
+                    }
+                }
+            </script>
             @error('password')
                 <p class="text-red-500 text-xs mt-1">{{ $message }}</p>
             @enderror

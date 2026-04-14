@@ -80,7 +80,7 @@ class AuthController extends Controller
             return redirect()->intended($this->redirectPath());
         }
 
-        return back()->withErrors(['password' => __('auth.auth_failed')]);
+        return back()->withErrors(['password' => __('auth.password_incorrect')]);
     }
 
     public function showSetPassword()
