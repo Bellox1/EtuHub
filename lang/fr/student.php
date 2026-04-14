@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'portal_title' => 'Espace Étudiant',
+    'welcome_user' => 'Bonjour, :name',
+    'academic_advisory' => 'Conseil Académique',
+    'academic_standing' => 'Rang Académique',
+    'semester_progress' => 'Progression du Semestre',
+    'actual' => 'Réel',
+    'predicted' => 'Prédit',
+    'latest_grades' => 'Dernières Notes',
+    'view_transcript' => 'Voir le Relevé',
+    'predictive_suite' => 'Suite Prédictive IA',
+    'launch_simulator' => 'Lancer le Simulateur',
+    'alerts' => 'Alertes Académiques',
+    'at_risk' => 'Risque Élevé',
+    'good_level' => 'Bon Niveau',
+    'mastery_index' => 'Indice de Maîtrise',
+    'growth_trajectory' => 'Trajectoire de croissance réelle vs prédite.',
+    'avg_label' => 'Moy.',
+    'no_grades' => 'Aucune note publiée pour le moment.',
+    'ai_prediction_text' => 'Notre IA prédit une moyenne finale de :score sur la base de vos performances actuelles.',
+    'at_risk_text' => 'Votre moyenne est inférieure à 10. Envisagez de rencontrer un conseiller.',
+    'good_level_text' => 'Maintenez vos efforts actuels pour atteindre vos objectifs.',
+];

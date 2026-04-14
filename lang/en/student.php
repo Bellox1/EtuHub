@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'portal_title' => 'Student Portal',
+    'welcome_user' => 'Welcome, :name',
+    'academic_advisory' => 'Academic Advisory',
+    'academic_standing' => 'Academic Standing',
+    'semester_progress' => 'Semester Progress',
+    'actual' => 'Actual',
+    'predicted' => 'Predicted',
+    'latest_grades' => 'Latest Grades',
+    'view_transcript' => 'View Transcript',
+    'predictive_suite' => 'AI Predictive Suite',
+    'launch_simulator' => 'Launch Simulator',
+    'alerts' => 'Academic Alerts',
+    'at_risk' => 'At Risk',
+    'good_level' => 'Good Level',
+    'mastery_index' => 'Mastery Index',
+    'growth_trajectory' => 'Real vs Predicted growth trajectory.',
+    'avg_label' => 'Avg',
+    'no_grades' => 'No grades published yet.',
+    'ai_prediction_text' => 'Our AI predicts a final average of :score based on your current performance.',
+    'at_risk_text' => 'Your average is below 10. Consider meeting your advisor.',
+    'good_level_text' => 'Maintain your current efforts to reach your goals.',
+];

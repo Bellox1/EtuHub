@@ -1,0 +1,19 @@
+# Product Requirements Document: Academix Predict
+
+## Overview
+Academix Predict is a web application designed for educational institutions to manage student results via Excel imports. It features automated student account creation, an OTP-based first login system, and a predictive analysis engine to help students understand their performance levels.
+
+## Key Personas
+1. **School Admin**: Configures the institution's branding, uploads Excel files, and manages the publication of results.
+2. **Student**: Accesses their own grades, receives performance insights, and manages their account.
+
+## Core Features
+- **Dynamic Branding**: Admins can upload a logo and set Primary, Secondary, and Tertiary colors. These colors propagate through the entire student interface.
+- **Smart Excel Import**: Automatic creation of students, classes, and subjects from a spreadsheet. Handles updates and prevents duplicates.
+- **OTP Authentication**: Secure first-time login process without initial passwords.
+- **Academic Dashboard**: High-fidelity visualization of grades and averages.
+- **Predictive Engine**: Analyzes existing data to categorize students (Strong, Average, At Risk) and provide suggestions.
+
+## Technical Foundation
+- **UI/UX Style**: Modern SaaS, clean hierarchy, responsive design.
+- **Technology Context**: Laravel / MySQL / Laravel Excel.

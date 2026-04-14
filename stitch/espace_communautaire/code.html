@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Academic Hub - Espace Communautaire</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#000f5c",
+                        "surface-bright": "#f9f9fe",
+                        "primary": "#00355f",
+                        "secondary": "#2d4add",
+                        "primary-container": "#0f4c81",
+                        "on-primary-fixed": "#001c37",
+                        "surface-variant": "#e2e2e7",
+                        "on-primary-fixed-variant": "#07497d",
+                        "on-error-container": "#93000a",
+                        "outline": "#727780",
+                        "on-secondary-container": "#fffbff",
+                        "on-primary-container": "#8ebdf9",
+                        "inverse-surface": "#2e3034",
+                        "primary-fixed": "#d2e4ff",
+                        "on-surface-variant": "#42474f",
+                        "surface-container-highest": "#e2e2e7",
+                        "surface-dim": "#d9dadf",
+                        "surface-container-high": "#e7e8ed",
+                        "on-error": "#ffffff",
+                        "background": "#f9f9fe",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f3f3f8",
+                        "on-tertiary-fixed": "#00201a",
+                        "on-secondary-fixed-variant": "#052fc8",
+                        "secondary-fixed": "#dee0ff",
+                        "secondary-fixed-dim": "#bac3ff",
+                        "tertiary": "#003b32",
+                        "inverse-primary": "#a0c9ff",
+                        "on-surface": "#191c1f",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#44ddc1",
+                        "secondary-container": "#4b65f7",
+                        "on-background": "#191c1f",
+                        "tertiary-fixed": "#68fadd",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#a0c9ff",
+                        "outline-variant": "#c2c7d1",
+                        "inverse-on-surface": "#f0f0f5",
+                        "tertiary-container": "#005448",
+                        "surface-container": "#ededf3",
+                        "surface": "#f9f9fe",
+                        "on-tertiary-container": "#2fcfb5",
+                        "surface-tint": "#2d6197",
+                        "on-tertiary-fixed-variant": "#005145",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface overflow-hidden h-screen flex">
+<!-- SideNavBar Component (JSON Execution) -->
+<aside class="flex flex-col h-screen fixed left-0 top-0 h-full w-64 border-r-0 bg-slate-100 dark:bg-slate-900 z-50">
+<div class="p-6">
+<h1 class="text-xl font-bold tracking-tighter text-blue-900 dark:text-blue-100 mb-1">Academic Hub</h1>
+<p class="text-xs text-slate-500 font-manrope font-semibold tracking-tight">The Digital Curator</p>
+</div>
+<nav class="flex-1 px-4 py-2 space-y-1 overflow-y-auto">
+<div class="mb-4">
+<button class="w-full bg-primary-container text-white py-3 px-4 rounded-xl flex items-center justify-center gap-2 font-semibold text-sm shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                    New Message
+                </button>
+</div>
+<!-- Tabs from JSON -->
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-600 font-manrope font-semibold tracking-tight text-sm hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+<span>Global</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-blue-700 dark:text-blue-300 font-bold border-r-4 border-blue-700 font-manrope tracking-tight text-sm bg-slate-200 dark:bg-slate-800 transition-colors rounded-l-xl" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span>Class</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-600 font-manrope font-semibold tracking-tight text-sm hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Group</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-600 font-manrope font-semibold tracking-tight text-sm hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span>Friends</span>
+</a>
+</nav>
+<div class="px-4 py-6 border-t border-slate-200 dark:border-slate-800 space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-blue-600 font-manrope font-semibold tracking-tight text-sm hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-blue-600 font-manrope font-semibold tracking-tight text-sm hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span>Support</span>
+</a>
+<div class="mt-6 flex items-center gap-3 px-4">
+<img alt="User profile" class="w-10 h-10 rounded-full border-2 border-white shadow-sm" data-alt="professional headshot of a student in a campus setting with natural warm lighting and soft bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqAow-EM6zhwNM2hSE2cjCr9EbjuHIPaaZg70t1lUOp7VNDnqZ-vdEBirtu5n9ri4fW4Zz5DBRUlQvxdXr45MGqYE-96BXSw3fKo3i78g16_3m8k59R3pAGeLEB9zwRDOZbyNuUxCf8DPxftUJn9sFZrXGvkW_sQ7Ty0X55y_zqp9CEjPF25zB83p1SDIsM3SktVnEL9HDMou4hnzC0kHzpRqQ25fHC1ldqOvaxGVjgW7-frvoomokPbSD5-HRj8SvVUiGYeEaVsJx"/>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-blue-900 dark:text-white uppercase tracking-widest">Alex Rivera</span>
+<span class="text-[10px] text-slate-500">Year 3 Student</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 flex-1 flex flex-col h-screen relative bg-surface-bright">
+<!-- TopNavBar Component (JSON Execution) -->
+<header class="flex justify-between items-center w-full px-6 py-3 sticky top-0 z-50 ml-0 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-slate-100 dark:border-slate-800 shadow-sm dark:shadow-none">
+<div class="flex items-center gap-8">
+<span class="text-lg font-black text-blue-900 dark:text-white uppercase tracking-tighter">Espace Communautaire</span>
+<div class="hidden lg:flex items-center gap-6">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 font-manrope text-sm tracking-wide transition-opacity opacity-80 hover:opacity-100" href="#">Directory</a>
+<a class="text-blue-700 dark:text-blue-300 border-b-2 border-blue-700 pb-1 font-manrope text-sm tracking-wide transition-opacity opacity-80 hover:opacity-100" href="#">Resources</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 font-manrope text-sm tracking-wide transition-opacity opacity-80 hover:opacity-100" href="#">Archives</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full text-xs w-64 focus:ring-2 focus:ring-primary/20" placeholder="Search archive..." type="text"/>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-blue-800 dark:text-blue-400 hover:bg-slate-100 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-blue-800 dark:text-blue-400 hover:bg-slate-100 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Chat Layout Area -->
+<div class="flex flex-1 overflow-hidden">
+<!-- Message Stream -->
+<section class="flex-1 flex flex-col bg-surface-bright">
+<div class="flex-1 overflow-y-auto p-8 space-y-8">
+<!-- Day Divider -->
+<div class="flex items-center gap-4 py-4">
+<div class="flex-1 h-[1px] bg-outline-variant/20"></div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant/60 bg-surface-container px-3 py-1 rounded-full">Today</span>
+<div class="flex-1 h-[1px] bg-outline-variant/20"></div>
+</div>
+<!-- Message Item: Other -->
+<div class="flex gap-4 max-w-2xl">
+<img class="w-10 h-10 rounded-full ring-2 ring-surface shadow-sm" data-alt="close-up of a friendly male student with short dark hair and a warm smile, high key studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxYSISrqaGVkfW6KvWRbR15byTS0VJlfrSTSdRZQyTY2bQrl4nSJ-suOC6jag1H3zZiLai47UIhyVtAvNP5ZyoVsh4XP3-3PnoL8UzrTXiy_e5lfotr8gejL5PDlnEJftH4HEmzghwfG67oagqxD_x61CI4Ejd7e8GJbDdQQzTZD_TJ2YIvFZpargUc5wgal3Q3ejyS2cFCw-hoQBAPdMjcEemdv5Akz1XmkivYYIJEsZ-YytqIDnfG7C1mG7vKmwsn5z8OmJSiMWL"/>
+<div class="space-y-1.5">
+<div class="flex items-center gap-2">
+<span class="font-bold text-sm text-primary">Lucas Bennett</span>
+<span class="bg-secondary/10 text-secondary text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full">Moderator</span>
+<span class="text-[10px] text-on-surface-variant/60">10:42 AM</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl rounded-tl-none shadow-sm text-sm text-on-surface leading-relaxed">
+                                Morning everyone! I've just uploaded the consolidated analytics for our group project. Please review the grade variance before our meeting this afternoon.
+                            </div>
+</div>
+</div>
+<!-- Interactive Data Card (Bento/Premium) -->
+<div class="ml-14 max-w-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden border border-outline-variant/10 group cursor-pointer hover:shadow-2xl transition-all">
+<div class="bg-primary p-4 flex justify-between items-start">
+<div>
+<h3 class="text-white font-bold text-sm tracking-tight">Shared Grade Analysis</h3>
+<p class="text-on-primary-container text-[11px]">Semester 1 Midterm Outcomes</p>
+</div>
+<span class="material-symbols-outlined text-white/50 group-hover:text-white transition-colors">analytics</span>
+</div>
+<div class="p-6 space-y-4">
+<div class="h-32 w-full bg-surface-container-low rounded-lg relative overflow-hidden flex items-end px-4 gap-2">
+<div class="w-1/4 bg-secondary h-[60%] rounded-t-sm"></div>
+<div class="w-1/4 bg-secondary/80 h-[45%] rounded-t-sm"></div>
+<div class="w-1/4 bg-secondary/60 h-[85%] rounded-t-sm"></div>
+<div class="w-1/4 bg-secondary/40 h-[30%] rounded-t-sm"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 to-transparent"></div>
+</div>
+<div class="flex justify-between items-center text-xs">
+<div class="flex flex-col">
+<span class="text-on-surface-variant/60">Median Score</span>
+<span class="font-bold text-primary">88.4%</span>
+</div>
+<button class="bg-primary text-white text-[11px] font-bold px-4 py-2 rounded-full shadow-sm hover:bg-primary-container transition-colors">Open Dashboard</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Message Item: Me -->
+<div class="flex gap-4 flex-row-reverse max-w-2xl ml-auto">
+<img class="w-10 h-10 rounded-full ring-2 ring-surface shadow-sm" data-alt="professional headshot of a student in a campus setting with natural warm lighting and soft bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1Kld6b0nBodsluthKIM94E8XZGhHTYF3-snpeGv5cs18em9OP4hA9BLn7WaB-wASir3X9srR84IlZM1ezxcp0lxHrbaHVjLvuc4fabbqQhRHp1-0ikVEJgEP8s9gIsa5spPvMehWNo5QPLB-SuoQwB4sneXeN-dqsSosARcGEKkO5BU0diXFTqxq1G1IqX8HXhCKFTvPAawtCkh20VUIxdGaRCr03TyDJjntscGTTeVXbVXo2XZdAS0BrM56N-iMK2pcQJnlenfeI"/>
+<div class="space-y-1.5 text-right">
+<div class="flex items-center gap-2 justify-end">
+<span class="text-[10px] text-on-surface-variant/60">10:45 AM</span>
+<span class="font-bold text-sm text-primary">You</span>
+</div>
+<div class="bg-primary text-white p-4 rounded-2xl rounded-tr-none shadow-sm text-sm leading-relaxed">
+                                Thanks Lucas. I noticed a small discrepancy in the class 4A cohort. Sending the raw PDF with my annotations now.
+                            </div>
+</div>
+</div>
+<!-- Project Resource Link Card -->
+<div class="mr-14 ml-auto max-w-xs">
+<div class="bg-surface-container-high p-3 rounded-xl flex items-center gap-4 hover:bg-surface-container-highest transition-colors cursor-pointer border border-outline-variant/20 shadow-sm">
+<div class="w-10 h-10 bg-error/10 text-error flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h4 class="text-xs font-bold text-primary truncate">Project_Revision_v2.pdf</h4>
+<p class="text-[10px] text-on-surface-variant/60">2.4 MB • Shared by You</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant/40">download</span>
+</div>
+</div>
+<!-- Message Item: Other -->
+<div class="flex gap-4 max-w-2xl">
+<img class="w-10 h-10 rounded-full ring-2 ring-surface shadow-sm" data-alt="portrait of a young woman smiling brightly in a creative studio environment with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFt-917JDC2KSqW-8vIAerpC-19AmpIhb0kCp5fEqRUbqYIoQfXWmyLWiiN66A2qw7BzPiVpT9Needhf3CQNt-nlTRN_m3m6P8W8d8NfM4WoqtgOjhNLlrtSjD25waD7WxmWhS7hvP7A9YyRSN2GFTTk1TXqelRfHq2fVFd4vyo0Totwl3J3pdSVgMsifLLFrvIugasg3bFkQKph28_DfRhaOY2zoxbqkqMALfhibIEe1VQ1-tYlfl042EAq0WUumQaEP_nUkwORRw"/>
+<div class="space-y-1.5">
+<div class="flex items-center gap-2">
+<span class="font-bold text-sm text-primary">Elena Rodriguez</span>
+<span class="bg-primary/5 text-primary-container text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full">Student</span>
+<span class="text-[10px] text-on-surface-variant/60">11:02 AM</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl rounded-tl-none shadow-sm text-sm text-on-surface leading-relaxed">
+                                Received it! Working on the design updates based on those annotations. Should have something to show by 2 PM. 🎨
+                            </div>
+</div>
+</div>
+</div>
+<!-- Sleek Message Input -->
+<div class="p-6 bg-surface-bright/80 backdrop-blur-md">
+<div class="bg-surface-container-lowest shadow-2xl rounded-2xl p-2 border border-outline-variant/10 flex items-center gap-3">
+<div class="flex items-center gap-1">
+<button class="p-2 hover:bg-surface-container-low rounded-xl text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-xl text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</button>
+</div>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-sm placeholder:text-outline/50" placeholder="Type your academic inquiry here..." type="text"/>
+<div class="flex items-center gap-1">
+<button class="px-4 py-2 bg-primary text-white rounded-xl flex items-center gap-2 text-sm font-bold shadow-md hover:bg-primary-container active:scale-95 transition-all">
+<span>Send</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+<div class="mt-2 flex gap-3 px-2">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline/60 flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">description</span> Attached: None
+                        </span>
+<div class="h-3 w-[1px] bg-outline-variant/30"></div>
+<span class="text-[9px] uppercase tracking-widest font-bold text-secondary flex items-center gap-1 cursor-pointer hover:underline">
+<span class="material-symbols-outlined text-[12px]">table_chart</span> Import Dataset
+                        </span>
+</div>
+</div>
+</section>
+<!-- Active Friends Right Panel -->
+<aside class="w-80 bg-surface-container-low border-l border-outline-variant/10 hidden xl:flex flex-col">
+<div class="p-6">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-sm font-black text-primary uppercase tracking-tighter">Active Network</h2>
+<span class="bg-tertiary text-white text-[10px] font-bold px-2 py-0.5 rounded-full">12 Online</span>
+</div>
+<div class="space-y-6">
+<!-- Friend Item -->
+<div class="group flex items-center gap-4 p-2 rounded-xl hover:bg-surface-container-lowest transition-all cursor-pointer">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="close-up portrait of a male student with short hair and modern glasses in a library setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUpRuSzqC-DHo1fVVS0Jgmj_U3kupMhfJD458CU4OY9y2CAApgsnYX8NlY2dIBj8_SWBc9WVocyFdV1xB42XPXKwZFIkOy_XZxdm9LowwuzZABIyp8wr1jeB8xHfZOSBEbd6joGzrKi-ayMxNyBUYLR_B2k8NasHx2PT0wB_HTx2lmDssOLC5QUUb_Nl4pcOSJuhwXM8lTWYjvR4P97e0pv0Fy_NbwxHT_tILbdK551dgNTdkAHFSdW2_J8_T5letghEhVTGSZy8ow"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-surface-container-low rounded-full"></div>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-primary">Marcus Thorne</h4>
+<p class="text-[10px] text-on-surface-variant/60 font-medium">Studying: Econ 101</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-2 text-secondary hover:bg-secondary/10 rounded-full transition-all">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+</button>
+</div>
+<!-- Friend Item -->
+<div class="group flex items-center gap-4 p-2 rounded-xl hover:bg-surface-container-lowest transition-all cursor-pointer">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="portrait of a young female student with long brown hair in a bright cafe interior, soft natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-Sg4hIY32mu4g7Yzep_Iq4FQIQlGu3YDhHtzt8hRcTpSq2-vWsgQKCrw0wP5ezke7xlTNvb9Q1OcpYVjVyQ8YV9AX3q_Si7P9_zbsUnLEsRigWqmZPwzdpCu4sDcAAtb8CnOU7lRSjMNSOBcDlL-Axc-Btk5C8tUzS06x_1C9ldXWkyejTmiJjTKqDqt6S-rC4pRzxsFOHNzkw-PnUAVBqMGy6G7JTfDp8Q3LArm5Dah90jTqD9S02kpaARlmaFtWDJfALC6XKneH"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-surface-container-low rounded-full"></div>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-primary">Sophie Chen</h4>
+<p class="text-[10px] text-on-surface-variant/60 font-medium">Idle: 5m ago</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-2 text-secondary hover:bg-secondary/10 rounded-full transition-all">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+</button>
+</div>
+<!-- Friend Item -->
+<div class="group flex items-center gap-4 p-2 rounded-xl hover:bg-surface-container-lowest transition-all cursor-pointer">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="candid headshot of a young male student looking thoughtfully away in a college hallway, cool industrial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArrG54Kqu-rSuQku2sJk-hfO-UC7yCKkC9xnbjI0qa4mGT_71RV92nVwEjbrpnqvLxWs0CLQHJ81bolhxFy7mZOKXR69mpw2kdpHJIbeVzIZsNJ5UudFVpTSWcFf1hoSWO_8Ufqf4K2kG5ueHcavG5QJWyFkXrv5GVxoRUG9A_CBDUapDGhzUSuIP0ZDu2j0U7wpbkpcMzj6NPjGTg599hGDUL0gqKaGPxg1CyuSofIQ-uZ1g74Qiu99aRCR2D7YPrCr2-xC1nzOp_"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-surface-container-low rounded-full"></div>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-primary">Julian Vose</h4>
+<p class="text-[10px] text-on-surface-variant/60 font-medium">Class: Advanced Math</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-2 text-secondary hover:bg-secondary/10 rounded-full transition-all">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+</button>
+</div>
+</div>
+<!-- Activity Summary Card -->
+<div class="mt-12 bg-primary/5 rounded-2xl p-5 border border-primary/10">
+<h5 class="text-[10px] font-black text-primary uppercase tracking-widest mb-3">Community Vitals</h5>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-xs text-on-surface-variant/80">Message Velocity</span>
+<span class="text-xs font-bold text-primary">High</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-xs text-on-surface-variant/80">Study Sessions</span>
+<span class="text-xs font-bold text-primary">4 Active</span>
+</div>
+<div class="w-full bg-outline-variant/30 h-1.5 rounded-full overflow-hidden">
+<div class="w-3/4 h-full bg-secondary rounded-full"></div>
+</div>
+<p class="text-[10px] text-center text-on-surface-variant/60">Community activity is up 12% today</p>
+</div>
+</div>
+</div>
+<div class="mt-auto p-6 border-t border-outline-variant/10">
+<button class="w-full border border-secondary text-secondary py-2 rounded-xl text-xs font-bold hover:bg-secondary hover:text-white transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[16px]">share</span>
+                        Share Lobby Link
+                    </button>
+</div>
+</aside>
+</div>
+</main>
+</body></html>

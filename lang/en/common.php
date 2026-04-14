@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'app_name' => 'ValidEtu',
+    'dashboard' => 'Dashboard',
+    'settings' => 'Settings',
+    'profile' => 'Profile',
+    'logout' => 'Logout',
+    'success' => 'Operation successful',
+    'error' => 'An error occurred',
+    'loading' => 'Loading...',
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'back' => 'Back',
+    'next' => 'Next',
+    'previous' => 'Previous',
+    'search' => 'Search',
+    'no_data' => 'No data available',
+    'welcome' => 'Welcome, :name',
+    'global_control' => 'Global Control',
+    'academic_suite' => 'Academic Suite',
+    'collaboration' => 'Collaboration',
+    'institutions' => 'Institutions',
+    'master_admin' => 'Master Admin',
+    'notifications' => 'Notifications',
+];
